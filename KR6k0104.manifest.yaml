@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6k0104/v1
+canonical_location: https://kanripo.org/bkk/KR6k0104/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 梵網經述記卷第一
+  identifiers:
+    alt_id:
+    - T85n2797
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2797.xml
+    old_id: T85n2797
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0104_000.yaml, hash: 'sha256:026adb6efea27375e8074217e3f95a8453294d05d23c99101d65c59e94ddc5f8'}
+  - {seq: 1, filename: KR6k0104_001.yaml, hash: 'sha256:25f355b30e5693c6268bbe5e3c41474dfe04fff7325d7ada22782c4a40cdbb62'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0104_001.markers.yaml, hash: 'sha256:124eaa3e27b44ef25bf29109ea98fadae2301225fe46d355ac6f4a328d5046bd'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0104_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 25833
+  label: 梵網經述記卷第一
+  type: juan
+  level: 1
+hash: sha256:a501956283229040f9913f693d207ca301ff8da61abec946eaa517b2d3f8270d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

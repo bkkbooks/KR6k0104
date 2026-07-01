@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0104/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 梵網經述記卷第一
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2797.xml
+    old_id: T85n2797
+hash: sha256:026adb6efea27375e8074217e3f95a8453294d05d23c99101d65c59e94ddc5f8
