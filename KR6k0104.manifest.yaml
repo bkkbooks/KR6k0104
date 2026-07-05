@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0104_000.yaml, hash: 'sha256:026adb6efea27375e8074217e3f95a8453294d05d23c99101d65c59e94ddc5f8'}
-  - {seq: 1, filename: KR6k0104_001.yaml, hash: 'sha256:25f355b30e5693c6268bbe5e3c41474dfe04fff7325d7ada22782c4a40cdbb62'}
+  - {seq: 1, filename: KR6k0104_001.yaml, hash: 'sha256:e62b7b3dde4a6a175808b9b198ea5dab64d76425c480a523e8d2e7c36f1e2d4c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0104_001.markers.yaml, hash: 'sha256:124eaa3e27b44ef25bf29109ea98fadae2301225fe46d355ac6f4a328d5046bd'}
+  - {seq: 0, role: markers, filename: assets/KR6k0104_000.markers.yaml, hash: 'sha256:aa933d95a35f3e99a1c1bdac2999fe7014cdb046eb795b049fbf0794b3eac590'}
+  - {seq: 1, role: markers, filename: assets/KR6k0104_001.markers.yaml, hash: 'sha256:a009e363a4570cab1be8b4cd4912175c71732f2d61466ed9ae6b99c3f00ee65a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 梵網經述記卷第一
   type: juan
   level: 1
-hash: sha256:a501956283229040f9913f693d207ca301ff8da61abec946eaa517b2d3f8270d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6a24f730406c70efdc076a5c01bd6b4bce48395a8207a7ae58eb3c19440ea6d8
